@@ -8,14 +8,7 @@ app_license = "mit"
 doctype_js = {
     "Task": "public/js/task.js"
 }
-scheduler_events = {
-    "cron": {
-        # Every Sunday at 11:55 PM (server time)
-        "55 23 * * 0": [
-            "vintro.api.auto_submit_timesheet.auto_submit_weekly_timesheets"
-        ]
-    }
-}
+
 
 # Apps
 # ------------------
